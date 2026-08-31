@@ -1,0 +1,195 @@
+@import url(http://awebfont.ir/css?id=1116);
+
+*{
+    direction: rtl;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'B Yekan', tahoma, Arial;
+    padding: 20px 80px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+}
+
+.header .right{
+    display: flex;
+    width: 50%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header .left{
+    display: flex;
+    width: 50%;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.header .right img{
+    width: 20%;
+    height:80%;
+    
+}
+
+ul{
+    list-style: none;
+}
+
+li{
+    display: inline-block;
+    margin: 0 20px;
+    font-size: 18px;
+    color: #a6a499;
+}
+
+li:hover{
+    color: #288ed9;
+}
+
+.header .left a{
+    text-decoration: none;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.header .left :last-child{
+    background-color: #288ed9;
+    color: aliceblue;
+    padding: 8px 20px;
+    border-radius: 30px;
+}
+
+.header .left :last-child:hover{
+    background-color: #2380c4;
+}
+
+.header .left :first-child{
+    color: #288ed9;
+    padding: 8px 20px;
+    border-radius: 30px;
+}
+
+.header .left :first-child:hover{
+    color: white;
+    text-shadow:0 1px 0 #288ed9, 0 -1px 0 #288ed9, 1px 0 0 #288ed9, -1px 0 0 #288ed9;
+    border: 2px solid #288ed9;
+}
+
+.main{
+    display: flex;
+    margin-top: 50px;
+    justify-content: 
+}
+
+.main .right{
+    text-align: justify;
+    width: 500px;
+    color: #a6a499;
+    font-weight: bold;
+    line-height: 30px;
+    font-size: 17px;
+}
+
+.main .left{
+    display: flex;
+    justify-content: center;
+    width: 800px;
+    height: 500px;
+}
+
+.main .right h1 , h3{
+    color: #288ed9;
+    margin: 20px 0;
+}
+
+.about-cont{
+    background-image: linear-gradient(white, #58b8ff 200%);
+    height: 700px;
+    overflow: hidden;
+    padding: 30px 50px;
+    margin-top: 80px;
+}
+
+.about-cont h1{
+    text-align: center;
+    height: 10%;
+}
+
+.about-in-cont{
+    display: flex;
+    height: 90%;
+    align-items: center;
+}
+
+.about{
+    border: 2px solid #a2a2a2;
+    margin: 0 10px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: #7e7e7e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding-top: 40px;
+}
+
+.about h2{
+    text-align: center;
+    background-color: #288ed9;
+    color: white;
+    margin-bottom: 15px;
+    width: 50%;
+    padding: 5px;
+    border-radius: 30px;
+    position: absolute;
+    top: -20px;
+}
+
+.about p{
+    text-align: justify;
+}
+
+.desc{
+    display: flex;
+    margin: 120px 0;
+    height: 500px;
+}
+
+.desc .right{
+    width: 50%;
+    text-align: justify;
+    color: #7e7e7e;
+    margin: 0 80px;
+}
+
+.desc .right h1{
+    margin-bottom: 30px;
+    color: #288ed9;
+}
+
+.desc .left img{
+    height: 400px;
+}
+
+.desc:nth-child(odd){
+    flex-direction: row-reverse;
+}
+
+
+
+
+
+
+
+
+
+
+
