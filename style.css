@@ -47,6 +47,7 @@ li{
     margin: 0 20px;
     font-size: 18px;
     color: #a6a499;
+    cursor: pointer;
 }
 
 li:hover{
